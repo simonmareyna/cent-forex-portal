@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg:     #070c18;
+  --card:   #0f1623;
+  --hover:  #161f30;
+  --border: #1c2a3d;
+  --green:  #10b981;
+  --red:    #ef4444;
+  --t1:     #f0f6ff;
+  --t2:     #8fa3bd;
+  --t3:     #4a6079;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--bg); color: var(--t1); }
+
+::-webkit-scrollbar       { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
